@@ -40,3 +40,6 @@ irm https://raw.githubusercontent.com/mttzzz/claude-cleaner-dist/main/win.ps1 | 
 - Расширение Claude in Chrome удаляется в самом браузере: если оно стоит, в
   конце будет написано, в каком браузере и профиле (например,
   chrome://extensions → Claude → Удалить).
+- Папки с вашими файлами из Claude (~/Claude, Документы/Claude) по умолчанию
+  не удаляются. Нужно удалить и их — в списке стрелкой до «Файлы, созданные в
+  Claude» и пробел.
