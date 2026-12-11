@@ -37,3 +37,6 @@ irm https://raw.githubusercontent.com/mttzzz/claude-cleaner-dist/main/win.ps1 | 
   «Разрешить». Если Mac переложит Claude в Корзину — очистите Корзину.
 - Safari очищается вручную: Safari → Настройки → Конфиденциальность →
   Управлять данными веб-сайтов → claude.ai → Удалить.
+- Расширение Claude in Chrome удаляется в самом браузере: если оно стоит, в
+  конце будет написано, в каком браузере и профиле (например,
+  chrome://extensions → Claude → Удалить).
